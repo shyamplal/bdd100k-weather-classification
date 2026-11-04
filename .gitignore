@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Deep Learning project files
+data/
+*.jpg
+*.jpeg
+*.png
+*.pth
+*.pt
+checkpoints/
